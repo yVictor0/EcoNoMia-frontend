@@ -1,0 +1,24 @@
+# dependências
+node_modules
+
+# build
+dist
+dist-ssr
+
+# variáveis de ambiente (use .env.example como modelo)
+.env
+.env.local
+.env.*.local
+
+# logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# editor / sistema
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+Thumbs.db
